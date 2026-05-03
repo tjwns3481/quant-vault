@@ -1,0 +1,102 @@
+/* Quant Vault Custom Style */
+
+/* MOC 노트 강조 (00- 시작 파일) */
+.markdown-preview-view h1:first-child {
+  border-bottom: 3px solid var(--interactive-accent);
+  padding-bottom: 0.5em;
+}
+
+/* Frontmatter 스타일 */
+.metadata-container {
+  background: var(--background-secondary);
+  border-left: 4px solid var(--interactive-accent);
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* 코드 블록 향상 */
+.markdown-source-view pre,
+.markdown-preview-view pre {
+  background: #1e1e1e;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.markdown-preview-view code {
+  background: var(--background-modifier-form-field);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+/* 표 가독성 */
+.markdown-preview-view table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.markdown-preview-view table th {
+  background: var(--background-secondary);
+  font-weight: 600;
+  border-bottom: 2px solid var(--interactive-accent);
+  padding: 8px;
+}
+
+.markdown-preview-view table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+/* 콜아웃 (Note/Warning) */
+.callout[data-callout="warning"] {
+  --callout-color: 255, 165, 0;
+}
+
+.callout[data-callout="danger"] {
+  --callout-color: 255, 0, 0;
+}
+
+/* Tag 스타일 */
+.tag {
+  background: var(--interactive-accent);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-right: 4px;
+}
+
+/* Internal Link 강조 */
+.cm-hmd-internal-link,
+.internal-link {
+  color: var(--interactive-accent);
+  font-weight: 500;
+}
+
+/* Dataview 테이블 */
+.dataview.table-view-table {
+  font-size: 0.9em;
+}
+
+.dataview .table-view-th {
+  background: var(--background-secondary);
+}
+
+/* 체크박스 향상 */
+input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+/* Graph view 노드 */
+.graph-view.color-circle {
+  border: 2px solid var(--background-primary);
+}
+
+/* 보안 경고 노트 (06_Personal) */
+.markdown-preview-view h1:contains("🔒"),
+.markdown-preview-view h1:contains("⚠️") {
+  background: linear-gradient(90deg, rgba(255,0,0,0.1), transparent);
+  padding: 8px;
+}

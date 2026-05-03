@@ -1,0 +1,17 @@
+{
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showLineNumber": true,
+  "spellcheck": false,
+  "showFrontmatter": true,
+  "promptDelete": false,
+  "tabSize": 2,
+  "strictLineBreaks": false,
+  "readableLineLength": false,
+  "defaultViewMode": "source",
+  "livePreview": true,
+  "attachmentFolderPath": "_attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "_Inbox"
+}

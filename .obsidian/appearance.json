@@ -1,0 +1,11 @@
+{
+  "theme": "obsidian",
+  "translucency": false,
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "monospaceFontFamily": "JetBrains Mono",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "quant-vault-style"
+  ]
+}
