@@ -1,0 +1,28 @@
+# 옵시디언 작업 파일
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/types.json
+
+# 본인 자료 (절대 git에 넣지 말 것!)
+06_Personal_Strategy/02-private-rules.md
+private_rules/
+*.private.*
+*.secret.*
+
+# 시스템
+.DS_Store
+.trash/
+Thumbs.db
+*.swp
+*.bak
+
+# 부가 첨부 (선택적으로)
+# _attachments/
+
+# 옵시디언 플러그인 데이터 (선택)
+.obsidian/plugins/*/data.json
+
+# Smart Connections 임베딩 (큼)
+.obsidian/plugins/smart-connections/multi/
+.smart-env/
